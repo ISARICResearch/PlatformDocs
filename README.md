@@ -34,3 +34,11 @@ To build and view the entire site locally run the following command from the rep
 make html
 ```
 and open the `_build/html/index.html` page in a browser of your choice.
+
+## Platform Service Status
+
+There is a separate site (below) to monitor the status of core platform components with public-facing apps, namely BRIDGE, VERTEX and LINK.
+
+https://status.isaric.org
+
+This site is maintained from the [ISARICResearch/ServiceStatus](https://github.com/ISARICResearch/ServiceStatus) repo.
